@@ -1,0 +1,28 @@
+{
+  "name": "smart-farm-backend",
+  "version": "1.0.0",
+  "description": "Enterprise RESTful API cho Hệ thống Quản lý Nông trại & Cửa hàng Nông sản tích hợp Gợi ý Sản phẩm thông minh và Hỗ trợ Quyết định Canh tác (PostgreSQL + Sequelize)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "multer": "^2.5.0",
+    "pg": "^8.13.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
